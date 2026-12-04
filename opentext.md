@@ -55,6 +55,24 @@ https://aq0xj1ewv.accounts.ondemand.com/saml2/idp/sso?sp=https://www.successfact
 
 
 
+LDAP
+1.DIT directory information treee
+2.DN distinguished name LDAPディレクトリ内のオブジェクトの場所を一意に識別するための名前です(例：cn=Tanaka,ou=Users,dc=company,dc=com)
+3.CN（Common Name）LDAPオブジェクトの名前を表す属性です。例：cn=Tanaka
+4.OU（Organizational Unit）、ディレクトリ内のユーザーやグループなどを組織的に分類するために使用します。
+例：
+　　dc=company,dc=com
+    ├── ou=Tokyo
+    ├── ou=Osaka
+    └── ou=Engineering
+
+5.DC = Domain Component LDAPディレクトリの階層構造において、ドメイン名を構成する要素を表す属性です。
+例：dc=company,dc=com
+
+
+
+
+
 
 
 
